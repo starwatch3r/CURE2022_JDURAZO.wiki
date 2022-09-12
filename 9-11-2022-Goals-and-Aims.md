@@ -1,0 +1,1 @@
+The goal of today is to complete exploring a list of papers on databases published on the year of 2021 to retrieve basic information about a compilation of research papers from the Nuclei Acid Research (https://academic.oup.com/nar). 
