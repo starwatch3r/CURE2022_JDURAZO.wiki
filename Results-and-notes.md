@@ -1,0 +1,1 @@
+Today, on 9/11/2022, I processed all of the articles assigned. I followed the Protocol #2 (Data collection) version 2022. 
